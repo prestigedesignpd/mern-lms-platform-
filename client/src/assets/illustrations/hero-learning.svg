@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" fill="none" role="img" aria-label="Student learning online on a laptop">
+  <!-- Soft organic backdrop -->
+  <path d="M96 376C54 328 58 242 98 182C138 122 198 62 292 54C386 46 492 78 544 152C596 226 588 334 526 378C464 422 138 424 96 376Z" fill="#EEF2FF"/>
+  <circle cx="496" cy="118" r="46" fill="#E0E7FF" opacity="0.7"/>
+  <circle cx="146" cy="144" r="28" fill="#E0E7FF" opacity="0.6"/>
+
+  <!-- Ground shadow -->
+  <ellipse cx="328" cy="396" rx="236" ry="18" fill="#E2E8F0"/>
+
+  <!-- Floating UI panel behind student -->
+  <rect x="272" y="138" width="186" height="132" rx="14" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+  <rect x="292" y="160" width="94" height="10" rx="5" fill="#E0E7FF"/>
+  <rect x="292" y="180" width="144" height="8" rx="4" fill="#F1F5F9"/>
+  <rect x="292" y="196" width="118" height="8" rx="4" fill="#F1F5F9"/>
+  <rect x="292" y="218" width="56" height="24" rx="8" fill="#4F46E5" opacity="0.15"/>
+
+  <!-- Video player card (top-left) -->
+  <g transform="rotate(-6 190 175)">
+    <rect x="136" y="136" width="108" height="78" rx="14" fill="#4F46E5"/>
+    <rect x="148" y="148" width="84" height="54" rx="8" fill="#4338CA"/>
+    <circle cx="190" cy="175" r="16" fill="#FFFFFF"/>
+    <path d="M186 168L198 175L186 182V168Z" fill="#4F46E5"/>
+  </g>
+
+  <!-- Graduation cap (top-right-center) -->
+  <g transform="translate(384, 72) rotate(-8)">
+    <path d="M44 18L88 34L44 50L0 34L44 18Z" fill="#312E81"/>
+    <path d="M18 41V59C18 66 30 72 44 72C58 72 70 66 70 59V41L44 50L18 41Z" fill="#1E1B4B"/>
+    <path d="M84 36V60" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+    <circle cx="84" cy="63" r="4" fill="#F59E0B"/>
+  </g>
+
+  <!-- Lightbulb idea icon (right) -->
+  <g transform="translate(502, 118)">
+    <circle cx="32" cy="32" r="24" fill="#FEF3C7"/>
+    <path d="M32 14C24.8 14 19 19.8 19 27C19 31.6 21.4 35.6 25 37.9V42C25 43.7 26.3 45 28 45H36C37.7 45 39 43.7 39 42V37.9C42.6 35.6 45 31.6 45 27C45 19.8 39.2 14 32 14Z" fill="#FBBF24"/>
+    <rect x="27" y="47" width="10" height="4" rx="2" fill="#94A3B8"/>
+    <path d="M32 4V9M52 27H57M7 27H12M46 13L50 9M18 13L14 9" stroke="#F59E0B" stroke-width="2.5" stroke-linecap="round"/>
+  </g>
+
+  <!-- Growth chart card (bottom-right) -->
+  <g transform="translate(476, 224)">
+    <rect x="0" y="0" width="92" height="72" rx="12" fill="#FFFFFF" stroke="#E2E8F0" stroke-width="2"/>
+    <rect x="16" y="42" width="10" height="16" rx="3" fill="#818CF8"/>
+    <rect x="32" y="34" width="10" height="24" rx="3" fill="#6366F1"/>
+    <rect x="48" y="24" width="10" height="34" rx="3" fill="#4F46E5"/>
+    <rect x="64" y="16" width="10" height="42" rx="3" fill="#4338CA"/>
+    <path d="M16 32L36 22L54 26L72 10" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M65 10H72V17" stroke="#4F46E5" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+
+  <!-- Potted plant (left) -->
+  <g transform="translate(88, 250)">
+    <path d="M38 92C22 76 14 54 18 32C34 44 42 66 42 92Z" fill="#10B981"/>
+    <path d="M44 92C44 62 56 36 74 22C74 48 64 74 48 92Z" fill="#059669"/>
+    <path d="M42 92C36 66 36 38 44 14C52 38 52 66 46 92Z" fill="#34D399"/>
+    <path d="M24 92H64L58 138H30L24 92Z" fill="#FBBF24"/>
+    <rect x="21" y="88" width="46" height="8" rx="4" fill="#F59E0B"/>
+  </g>
+
+  <!-- Stack of books -->
+  <g transform="translate(154, 324)">
+    <rect x="0" y="42" width="96" height="18" rx="4" fill="#1E293B"/>
+    <rect x="8" y="45" width="76" height="12" rx="2" fill="#E2E8F0"/>
+    <rect x="6" y="24" width="92" height="18" rx="4" fill="#4F46E5"/>
+    <rect x="14" y="27" width="72" height="12" rx="2" fill="#EEF2FF"/>
+    <rect x="2" y="6" width="88" height="18" rx="4" fill="#F97316"/>
+    <rect x="10" y="9" width="68" height="12" rx="2" fill="#FFF7ED"/>
+  </g>
+
+  <!-- Student sitting cross-legged -->
+  <g>
+    <!-- Legs (dark navy pants) -->
+    <path d="M254 344C230 348 220 368 238 380C258 392 314 392 346 384L332 348L254 344Z" fill="#0F172A"/>
+    <path d="M412 344C436 348 446 368 428 380C408 392 352 392 320 384L334 348L412 344Z" fill="#1E293B"/>
+    <!-- Sneakers -->
+    <ellipse cx="264" cy="384" rx="20" ry="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+    <ellipse cx="402" cy="384" rx="20" ry="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="2"/>
+
+    <!-- Hoodie torso (indigo) -->
+    <path d="M276 226C276 206 294 192 318 192H348C372 192 390 206 390 226L406 342H260L276 226Z" fill="#4F46E5"/>
+    <!-- Hoodie pocket & strings -->
+    <path d="M318 196V228M348 196V228" stroke="#C7D2FE" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Neck & Head -->
+    <rect x="320" y="168" width="26" height="28" rx="10" fill="#FDBA74"/>
+    <circle cx="333" cy="142" r="32" fill="#FDBA74"/>
+    <!-- Hair -->
+    <path d="M300 138C298 112 318 96 342 100C362 104 370 120 366 138C360 126 350 120 334 122C320 124 310 132 300 138Z" fill="#0F172A"/>
+    <!-- Eyes & smile -->
+    <circle cx="323" cy="142" r="3" fill="#0F172A"/>
+    <circle cx="343" cy="142" r="3" fill="#0F172A"/>
+    <path d="M326 154C330 158 336 158 340 154" stroke="#9A3412" stroke-width="2.5" stroke-linecap="round"/>
+
+    <!-- Arms holding laptop -->
+    <path d="M276 230L256 296L294 310" stroke="#4338CA" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M390 230L410 296L372 310" stroke="#4338CA" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="294" cy="310" r="10" fill="#FDBA74"/>
+    <circle cx="372" cy="310" r="10" fill="#FDBA74"/>
+
+    <!-- Laptop -->
+    <rect x="274" y="256" width="118" height="72" rx="8" fill="#334155"/>
+    <rect x="280" y="262" width="106" height="60" rx="4" fill="#475569"/>
+    <circle cx="333" cy="292" r="7" fill="#94A3B8" opacity="0.6"/>
+    <path d="M262 328H404L412 338H254L262 328Z" fill="#1E293B"/>
+  </g>
+</svg>

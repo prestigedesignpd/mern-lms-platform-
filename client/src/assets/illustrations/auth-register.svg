@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 440" fill="none" role="img" aria-label="Learner sitting on books with laptop">
+  <ellipse cx="260" cy="392" rx="185" ry="16" fill="#E0E7FF"/>
+  <!-- Books stack -->
+  <rect x="86" y="344" width="248" height="32" rx="6" fill="#4338CA"/>
+  <rect x="102" y="350" width="210" height="20" rx="3" fill="#EEF2FF"/>
+  <rect x="104" y="308" width="232" height="32" rx="6" fill="#4F46E5"/>
+  <rect x="120" y="314" width="194" height="20" rx="3" fill="#E0E7FF"/>
+  <rect x="92" y="272" width="236" height="32" rx="6" fill="#6366F1"/>
+  <rect x="108" y="278" width="196" height="20" rx="3" fill="#F8FAFC"/>
+  <!-- Plant -->
+  <path d="M98 310C82 288 76 264 84 240C100 256 108 282 102 310Z" fill="#10B981"/>
+  <path d="M104 310C108 280 124 256 140 242C136 270 122 296 106 310Z" fill="#059669"/>
+  <path d="M84 310H122L116 344H90L84 310Z" fill="#94A3B8"/>
+  <!-- Graduation cap -->
+  <g transform="translate(308, 74) rotate(-8)">
+    <path d="M44 16L88 32L44 48L0 32L44 16Z" fill="#312E81"/>
+    <path d="M18 39V57C18 64 30 70 44 70C58 70 70 64 70 57V39L44 48L18 39Z" fill="#1E1B4B"/>
+    <path d="M84 34V58" stroke="#F59E0B" stroke-width="3" stroke-linecap="round"/>
+  </g>
+  <!-- Profile card badge -->
+  <rect x="336" y="170" width="76" height="58" rx="10" fill="#4F46E5"/>
+  <circle cx="374" cy="192" r="10" fill="#FFFFFF"/>
+  <path d="M358 214C360 205 366 202 374 202C382 202 388 205 390 214" fill="#FFFFFF"/>
+  <!-- Person sitting -->
+  <path d="M214 190C214 174 228 164 246 164H268C286 164 300 174 300 190L310 272H204L214 190Z" fill="#4F46E5"/>
+  <circle cx="257" cy="132" r="24" fill="#FDBA74"/>
+  <path d="M232 132C232 110 244 100 258 100C272 100 284 110 284 132V162H232V132Z" fill="#0F172A"/>
+  <circle cx="257" cy="134" r="21" fill="#FDBA74"/>
+  <path d="M236 126C242 114 256 110 270 116C275 118 278 122 278 128C268 120 254 120 236 126Z" fill="#0F172A"/>
+  <circle cx="249" cy="134" r="2.5" fill="#0F172A"/>
+  <circle cx="265" cy="134" r="2.5" fill="#0F172A"/>
+  <!-- Laptop -->
+  <rect x="234" y="218" width="96" height="56" rx="6" fill="#1E293B"/>
+  <rect x="240" y="224" width="84" height="44" rx="3" fill="#334155"/>
+  <path d="M224 272H338L344 278H218L224 272Z" fill="#0F172A"/>
+</svg>

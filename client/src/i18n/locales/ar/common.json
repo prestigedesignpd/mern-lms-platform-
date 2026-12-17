@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "announcementPrefix": "مسارات مهنية جديدة في",
+    "announcementMiddle": "و",
+    "announcementSuffix": "متاحة الآن.",
+    "browsePrograms": "تصفح البرامج",
+    "courses": "الدورات",
+    "instructors": "المدربون",
+    "pricing": "الأسعار",
+    "searchPlaceholder": "ابحث عن الدورات...",
+    "login": "تسجيل الدخول",
+    "signUp": "إنشاء حساب",
+    "explore": "استكشف",
+    "dashboard": "لوحة التحكم",
+    "settings": "الإعدادات",
+    "logout": "تسجيل الخروج",
+    "myLearning": "تعلمي",
+    "instructorStudio": "استوديو المدرب",
+    "adminPanel": "لوحة الإدارة",
+    "trustedLearners": "موثوق به من أكثر من 50,000 متعلم"
+  },
+  "footer": {
+    "tagline": "تعلّم. تدرّب. تطوّر. دورات احترافية مصممة لمساعدتك على اكتساب مهارات عملية وتطوير مسارك المهني.",
+    "trusted": "موثوق به من أكثر من 50,000 متعلم حول العالم",
+    "quickLinks": "روابط سريعة",
+    "topTracks": "أهم المسارات",
+    "support": "الدعم",
+    "weeklyDigest": "النشرة الأسبوعية",
+    "digestDescription": "احصل على أحدث البرامج وأدلة المسار المهني والعروض الحصرية.",
+    "emailPlaceholder": "you@example.com",
+    "subscribe": "اشتراك",
+    "rights": "جميع الحقوق محفوظة.",
+    "terms": "الشروط",
+    "privacy": "الخصوصية",
+    "helpCenter": "مركز المساعدة"
+  },
+  "course": {
+    "free": "مجاني",
+    "enroll": "التسجيل",
+    "continue": "متابعة",
+    "completed": "مكتمل",
+    "certificate": "الشهادة",
+    "rewatch": "إعادة المشاهدة",
+    "percentComplete": "مكتمل {{percent}}%",
+    "popularPrograms": "البرامج الشائعة",
+    "viewAllCourses": "عرض جميع الدورات",
+    "all": "الكل"
+  },
+  "dashboard": {
+    "searchPlaceholder": "ابحث عن الدورات أو الدروس أو المواضيع...",
+    "collapseSidebar": "طي الشريط الجانبي",
+    "expandSidebar": "توسيع الشريط الجانبي"
+  },
+  "language": {
+    "label": "اللغة"
+  },
+  "home": {
+    "pillText": "تعلّم • تدرّب • تطوّر",
+    "headlinePrefix": "طوّر مهاراتك",
+    "headlineHighlight": "عبر الإنترنت",
+    "subtitle": "تعلّم من الخبراء في أي وقت ومن أي مكان.",
+    "exploreCourses": "استكشف الدورات",
+    "watchVideo": "شاهد الفيديو",
+    "happyLearners": "أكثر من 50 ألف متعلم سعيد",
+    "topInstructorsTitle": "أفضل المدربين لدينا",
+    "topInstructorsSubtitle": "تعلّم من نخبة الخبراء في المجال",
+    "viewAllInstructors": "عرض جميع المدربين",
+    "testimonialsTitle": "ماذا يقول متعلمونا",
+    "testimonialsSubtitle": "قصص حقيقية لطلاب طوّروا مسيرتهم المهنية",
+    "ctaTitle": "ابدأ التعلّم اليوم!",
+    "ctaSubtitle": "انضم إلى آلاف الطلاب الذين يتقنون مهارات جديدة.",
+    "ctaButton": "ابدأ الآن",
+    "whyTitle": "لماذا تختارنا؟",
+    "whySubtitle": "اختبر التميز في التعليم الإلكتروني",
+    "whyCta": "ابدأ الآن"
+  }
+}

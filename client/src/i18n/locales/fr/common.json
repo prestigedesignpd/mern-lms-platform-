@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "announcementPrefix": "Nouveaux parcours carrière en",
+    "announcementMiddle": "et",
+    "announcementSuffix": "disponibles.",
+    "browsePrograms": "Voir les programmes",
+    "courses": "Cours",
+    "instructors": "Formateurs",
+    "pricing": "Tarifs",
+    "searchPlaceholder": "Rechercher un cours...",
+    "login": "Connexion",
+    "signUp": "S'inscrire",
+    "explore": "Explorer",
+    "dashboard": "Tableau de bord",
+    "settings": "Paramètres",
+    "logout": "Déconnexion",
+    "myLearning": "Mon apprentissage",
+    "instructorStudio": "Studio formateur",
+    "adminPanel": "Panneau admin",
+    "trustedLearners": "Approuvé par plus de 50 000 apprenants"
+  },
+  "footer": {
+    "tagline": "Apprenez. Pratiquez. Progressez. Des cours conçus pour développer des compétences concrètes et faire avancer votre carrière.",
+    "trusted": "Approuvé par plus de 50 000 apprenants dans le monde",
+    "quickLinks": "Liens rapides",
+    "topTracks": "Parcours populaires",
+    "support": "Support",
+    "weeklyDigest": "Infolettre hebdo",
+    "digestDescription": "Recevez des programmes sélectionnés, des guides carrière et des offres exclusives.",
+    "emailPlaceholder": "vous@exemple.com",
+    "subscribe": "S'abonner",
+    "rights": "Tous droits réservés.",
+    "terms": "Conditions",
+    "privacy": "Confidentialité",
+    "helpCenter": "Centre d'aide"
+  },
+  "course": {
+    "free": "Gratuit",
+    "enroll": "S'inscrire",
+    "continue": "Continuer",
+    "completed": "Terminé",
+    "certificate": "Certificat",
+    "rewatch": "Revoir",
+    "percentComplete": "{{percent}}% terminé",
+    "popularPrograms": "Programmes populaires",
+    "viewAllCourses": "Voir tous les cours",
+    "all": "Tous"
+  },
+  "dashboard": {
+    "searchPlaceholder": "Rechercher des cours, leçons ou sujets...",
+    "collapseSidebar": "Réduire la barre latérale",
+    "expandSidebar": "Développer la barre latérale"
+  },
+  "language": {
+    "label": "Langue"
+  },
+  "home": {
+    "pillText": "Apprendre • Pratiquer • Progresser",
+    "headlinePrefix": "Développez vos compétences",
+    "headlineHighlight": "en ligne",
+    "subtitle": "Apprenez avec des experts, partout et à tout moment.",
+    "exploreCourses": "Explorer les cours",
+    "watchVideo": "Voir la vidéo",
+    "happyLearners": "50K+ apprenants satisfaits",
+    "topInstructorsTitle": "Nos meilleurs formateurs",
+    "topInstructorsSubtitle": "Apprenez auprès des meilleurs experts du secteur",
+    "viewAllInstructors": "Voir tous les formateurs",
+    "testimonialsTitle": "Ce que disent nos apprenants",
+    "testimonialsSubtitle": "Des témoignages réels d'étudiants qui ont boosté leur carrière",
+    "ctaTitle": "Commencez à apprendre aujourd'hui !",
+    "ctaSubtitle": "Rejoignez des milliers d'étudiants qui maîtrisent de nouvelles compétences.",
+    "ctaButton": "Commencer maintenant",
+    "whyTitle": "Pourquoi nous choisir ?",
+    "whySubtitle": "L'excellence dans l'éducation en ligne",
+    "whyCta": "Commencer"
+  }
+}

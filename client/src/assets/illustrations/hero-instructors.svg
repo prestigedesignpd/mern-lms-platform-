@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 380" fill="none" role="img" aria-label="Instructor teaching learners">
+  <ellipse cx="260" cy="342" rx="200" ry="16" fill="#E0E7FF"/>
+  <!-- Presentation Board -->
+  <rect x="242" y="54" width="210" height="148" rx="10" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <rect x="260" y="72" width="174" height="18" rx="4" fill="#EEF2FF"/>
+  <!-- Graduation Cap on Board -->
+  <path d="M347 104L388 120L347 136L306 120L347 104Z" fill="#4F46E5"/>
+  <path d="M324 127V144C324 150 334 155 347 155C360 155 370 150 370 144V127L347 136L324 127Z" fill="#4338CA"/>
+  <rect x="262" y="170" width="120" height="8" rx="4" fill="#E2E8F0"/>
+  <!-- Plants -->
+  <path d="M84 294C70 272 68 244 76 220C90 236 96 264 88 294Z" fill="#10B981"/>
+  <path d="M90 294C96 264 112 240 126 226C122 254 108 280 92 294Z" fill="#059669"/>
+  <path d="M72 294H106L100 332H78L72 294Z" fill="#64748B"/>
+  <!-- Instructor standing -->
+  <path d="M168 158C168 140 182 128 202 128H226C246 128 260 140 260 158L270 250H158L168 158Z" fill="#6366F1"/>
+  <path d="M206 128L214 174L222 128" fill="#FFFFFF"/>
+  <rect x="180" y="250" width="22" height="82" rx="6" fill="#1E293B"/>
+  <rect x="224" y="250" width="22" height="82" rx="6" fill="#0F172A"/>
+  <path d="M254 148L302 124" stroke="#6366F1" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="306" cy="122" r="9" fill="#FDBA74"/>
+  <circle cx="214" cy="96" r="24" fill="#FDBA74"/>
+  <path d="M190 92C190 72 204 62 222 66C234 68 240 78 237 92C228 82 208 82 190 92Z" fill="#0F172A"/>
+  <!-- Audience silhouettes -->
+  <circle cx="290" cy="274" r="20" fill="#0F172A"/>
+  <path d="M258 336C260 308 272 296 290 296C308 296 320 308 322 336H258Z" fill="#4F46E5"/>
+  <circle cx="364" cy="272" r="20" fill="#1E293B"/>
+  <path d="M332 336C334 308 346 296 364 296C382 296 394 308 396 336H332Z" fill="#F59E0B"/>
+  <circle cx="436" cy="276" r="20" fill="#0F172A"/>
+  <path d="M404 336C406 308 418 296 436 296C454 296 466 308 468 336H404Z" fill="#1E293B"/>
+</svg>

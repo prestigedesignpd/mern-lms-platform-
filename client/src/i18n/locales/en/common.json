@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "announcementPrefix": "New career tracks in",
+    "announcementMiddle": "and",
+    "announcementSuffix": "are live.",
+    "browsePrograms": "Browse programs",
+    "courses": "Courses",
+    "instructors": "Instructors",
+    "pricing": "Pricing",
+    "searchPlaceholder": "Search courses...",
+    "login": "Login",
+    "signUp": "Sign Up",
+    "explore": "Explore",
+    "dashboard": "Dashboard",
+    "settings": "Settings",
+    "logout": "Log Out",
+    "myLearning": "My Learning",
+    "instructorStudio": "Instructor Studio",
+    "adminPanel": "Admin Panel",
+    "trustedLearners": "Trusted by 50,000+ learners"
+  },
+  "footer": {
+    "tagline": "Learn. Practice. Grow. Industry-grade courses designed to help you build real-world skills and advance your career.",
+    "trusted": "Trusted by 50,000+ learners worldwide",
+    "quickLinks": "Quick Links",
+    "topTracks": "Top Tracks",
+    "support": "Support",
+    "weeklyDigest": "Weekly Digest",
+    "digestDescription": "Get curated new programs, career guides, and exclusive discounts.",
+    "emailPlaceholder": "you@example.com",
+    "subscribe": "Subscribe",
+    "rights": "All rights reserved.",
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "helpCenter": "Help Center"
+  },
+  "course": {
+    "free": "Free",
+    "enroll": "Enroll",
+    "continue": "Continue",
+    "completed": "Completed",
+    "certificate": "Certificate",
+    "rewatch": "Rewatch",
+    "percentComplete": "{{percent}}% complete",
+    "popularPrograms": "Popular Programs",
+    "viewAllCourses": "View All Courses",
+    "all": "All"
+  },
+  "dashboard": {
+    "searchPlaceholder": "Search courses, lessons, or topics...",
+    "collapseSidebar": "Collapse sidebar",
+    "expandSidebar": "Expand sidebar"
+  },
+  "language": {
+    "label": "Language"
+  },
+  "home": {
+    "pillText": "Learn • Practice • Grow",
+    "headlinePrefix": "Upgrade Your Skills",
+    "headlineHighlight": "Online",
+    "subtitle": "Learn from experts, anytime, anywhere.",
+    "exploreCourses": "Explore Courses",
+    "watchVideo": "Watch Video",
+    "happyLearners": "50K+ Happy Learners",
+    "topInstructorsTitle": "Our Top Instructors",
+    "topInstructorsSubtitle": "Learn from the best in the industry",
+    "viewAllInstructors": "View All Instructors",
+    "testimonialsTitle": "What Our Learners Say",
+    "testimonialsSubtitle": "Real stories from students who upgraded their careers",
+    "ctaTitle": "Start Learning Today!",
+    "ctaSubtitle": "Join thousands of students mastering new skills.",
+    "ctaButton": "Get Started Now",
+    "whyTitle": "Why Choose Us?",
+    "whySubtitle": "Experience excellence in online education",
+    "whyCta": "Get Started"
+  }
+}

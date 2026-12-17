@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 320" fill="none" role="img" aria-label="404 Not Found illustration">
+  <ellipse cx="280" cy="286" rx="220" ry="16" fill="#E0E7FF"/>
+  <!-- Left 4 -->
+  <path d="M120 226V188H64V166L116 96H148V166H166V188H148V226H120ZM92 166H120V128L92 166Z" fill="#4F46E5"/>
+  <!-- Right 4 -->
+  <path d="M402 226V188H346V166L398 96H430V166H448V188H430V226H402ZM374 166H402V128L374 166Z" fill="#4F46E5"/>
+  <!-- Magnifying Glass 0 -->
+  <circle cx="256" cy="176" r="64" fill="#FFFFFF" stroke="#6366F1" stroke-width="18"/>
+  <path d="M300 220L342 262" stroke="#1E1B4B" stroke-width="18" stroke-linecap="round"/>
+  <text x="256" y="196" text-anchor="middle" fill="#4F46E5" font-size="62" font-weight="800" font-family="sans-serif">?</text>
+  <!-- Oops sign -->
+  <g transform="translate(454, 118) rotate(10)">
+    <rect x="0" y="0" width="76" height="40" rx="6" fill="#6366F1"/>
+    <text x="38" y="26" text-anchor="middle" fill="#FFFFFF" font-size="18" font-weight="800" font-family="sans-serif">Oops!</text>
+    <rect x="34" y="40" width="8" height="84" fill="#4338CA"/>
+  </g>
+  <!-- Person sitting on magnifying glass -->
+  <circle cx="256" cy="64" r="16" fill="#FDBA74"/>
+  <path d="M240 62C240 48 250 42 262 44C270 46 274 54 272 62C264 56 250 56 240 62Z" fill="#0F172A"/>
+  <path d="M236 86C236 76 244 72 256 72C268 72 276 76 276 86L282 114H230L236 86Z" fill="#6366F1"/>
+  <path d="M238 114L226 146" stroke="#0F172A" stroke-width="12" stroke-linecap="round"/>
+  <path d="M274 114L286 146" stroke="#1E293B" stroke-width="12" stroke-linecap="round"/>
+</svg>

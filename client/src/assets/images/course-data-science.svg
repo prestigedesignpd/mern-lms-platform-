@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg-ds" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E0E7FF"/>
+      <stop offset="100%" stop-color="#F1F5F9"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-ds)"/>
+  <!-- Plant on left -->
+  <rect x="44" y="240" width="64" height="72" rx="8" fill="#94A3B8"/>
+  <path d="M76 240C54 210 46 176 58 148C78 168 86 202 78 240Z" fill="#10B981"/>
+  <path d="M78 240C84 202 104 172 124 154C120 190 104 220 82 240Z" fill="#059669"/>
+  <!-- Analytics monitor -->
+  <rect x="160" y="50" width="380" height="236" rx="16" fill="#1E293B"/>
+  <rect x="176" y="66" width="348" height="204" rx="8" fill="#F8FAFC"/>
+  <rect x="316" y="286" width="68" height="24" fill="#64748B"/>
+  <rect x="276" y="308" width="148" height="12" rx="6" fill="#94A3B8"/>
+  <!-- Pie chart & bars -->
+  <circle cx="352" cy="168" r="64" fill="#6366F1"/>
+  <path d="M352 168V104A64 64 0 0 1 416 168H352Z" fill="#38BDF8"/>
+  <path d="M352 168H416A64 64 0 0 1 334 229L352 168Z" fill="#818CF8"/>
+  <circle cx="352" cy="168" r="24" fill="#F8FAFC"/>
+  <!-- Side KPIs -->
+  <rect x="198" y="96" width="76" height="12" rx="6" fill="#CBD5E1"/>
+  <rect x="198" y="122" width="56" height="32" rx="6" fill="#E0E7FF"/>
+  <rect x="198" y="168" width="56" height="32" rx="6" fill="#DBEAFE"/>
+  <rect x="444" y="100" width="56" height="136" rx="8" fill="#EEF2FF"/>
+  <rect x="456" y="182" width="12" height="40" rx="4" fill="#4F46E5"/>
+  <rect x="476" y="152" width="12" height="70" rx="4" fill="#6366F1"/>
+</svg>

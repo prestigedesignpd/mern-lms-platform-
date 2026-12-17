@@ -1,0 +1,77 @@
+{
+  "nav": {
+    "announcementPrefix": "Nuevas rutas de carrera en",
+    "announcementMiddle": "y",
+    "announcementSuffix": "disponibles.",
+    "browsePrograms": "Explorar programas",
+    "courses": "Cursos",
+    "instructors": "Instructores",
+    "pricing": "Precios",
+    "searchPlaceholder": "Buscar cursos...",
+    "login": "Iniciar sesión",
+    "signUp": "Registrarse",
+    "explore": "Explorar",
+    "dashboard": "Panel",
+    "settings": "Configuración",
+    "logout": "Cerrar sesión",
+    "myLearning": "Mi aprendizaje",
+    "instructorStudio": "Estudio instructor",
+    "adminPanel": "Panel admin",
+    "trustedLearners": "Con la confianza de más de 50.000 estudiantes"
+  },
+  "footer": {
+    "tagline": "Aprende. Practica. Crece. Cursos diseñados para desarrollar habilidades reales e impulsar tu carrera.",
+    "trusted": "Con la confianza de más de 50.000 estudiantes en todo el mundo",
+    "quickLinks": "Enlaces rápidos",
+    "topTracks": "Rutas destacadas",
+    "support": "Soporte",
+    "weeklyDigest": "Resumen semanal",
+    "digestDescription": "Recibe nuevos programas, guías de carrera y descuentos exclusivos.",
+    "emailPlaceholder": "tu@ejemplo.com",
+    "subscribe": "Suscribirse",
+    "rights": "Todos los derechos reservados.",
+    "terms": "Términos",
+    "privacy": "Privacidad",
+    "helpCenter": "Centro de ayuda"
+  },
+  "course": {
+    "free": "Gratis",
+    "enroll": "Inscribirse",
+    "continue": "Continuar",
+    "completed": "Completado",
+    "certificate": "Certificado",
+    "rewatch": "Ver de nuevo",
+    "percentComplete": "{{percent}}% completado",
+    "popularPrograms": "Programas populares",
+    "viewAllCourses": "Ver todos los cursos",
+    "all": "Todos"
+  },
+  "dashboard": {
+    "searchPlaceholder": "Buscar cursos, lecciones o temas...",
+    "collapseSidebar": "Contraer barra lateral",
+    "expandSidebar": "Expandir barra lateral"
+  },
+  "language": {
+    "label": "Idioma"
+  },
+  "home": {
+    "pillText": "Aprende • Practica • Crece",
+    "headlinePrefix": "Mejora tus habilidades",
+    "headlineHighlight": "en línea",
+    "subtitle": "Aprende de expertos, en cualquier momento y lugar.",
+    "exploreCourses": "Explorar cursos",
+    "watchVideo": "Ver video",
+    "happyLearners": "50K+ estudiantes felices",
+    "topInstructorsTitle": "Nuestros mejores instructores",
+    "topInstructorsSubtitle": "Aprende de los mejores profesionales del sector",
+    "viewAllInstructors": "Ver todos los instructores",
+    "testimonialsTitle": "Lo que dicen nuestros estudiantes",
+    "testimonialsSubtitle": "Historias reales de estudiantes que impulsaron su carrera",
+    "ctaTitle": "¡Empieza a aprender hoy!",
+    "ctaSubtitle": "Únete a miles de estudiantes que dominan nuevas habilidades.",
+    "ctaButton": "Comenzar ahora",
+    "whyTitle": "¿Por qué elegirnos?",
+    "whySubtitle": "Vive la excelencia en educación en línea",
+    "whyCta": "Comenzar"
+  }
+}

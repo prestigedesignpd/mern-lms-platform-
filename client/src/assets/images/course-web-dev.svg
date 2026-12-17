@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" fill="none">
+  <defs>
+    <linearGradient id="bg-web" x1="0" y1="0" x2="640" y2="360" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#E2E8F0"/>
+      <stop offset="100%" stop-color="#CBD5E1"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="360" fill="url(#bg-web)"/>
+  <!-- Desk surface -->
+  <rect x="0" y="255" width="640" height="105" fill="#D6B89C"/>
+  <!-- Coffee mug -->
+  <rect x="46" y="216" width="44" height="52" rx="8" fill="#F8FAFC"/>
+  <path d="M90 228H100C106 228 106 254 100 254H90" stroke="#F8FAFC" stroke-width="6"/>
+  <!-- Laptop -->
+  <rect x="150" y="64" width="340" height="202" rx="14" fill="#1E293B"/>
+  <rect x="164" y="78" width="312" height="174" rx="6" fill="#0F172A"/>
+  <!-- Code lines -->
+  <rect x="184" y="100" width="76" height="8" rx="4" fill="#6366F1"/>
+  <rect x="270" y="100" width="54" height="8" rx="4" fill="#38BDF8"/>
+  <rect x="198" y="120" width="110" height="8" rx="4" fill="#34D399"/>
+  <rect x="318" y="120" width="68" height="8" rx="4" fill="#94A3B8"/>
+  <rect x="198" y="140" width="146" height="8" rx="4" fill="#FBBF24"/>
+  <rect x="212" y="160" width="94" height="8" rx="4" fill="#818CF8"/>
+  <rect x="316" y="160" width="84" height="8" rx="4" fill="#38BDF8"/>
+  <rect x="198" y="180" width="128" height="8" rx="4" fill="#34D399"/>
+  <rect x="184" y="200" width="66" height="8" rx="4" fill="#6366F1"/>
+  <!-- Laptop base -->
+  <path d="M118 266H522L544 292H96L118 266Z" fill="#94A3B8"/>
+  <rect x="280" y="274" width="80" height="6" rx="3" fill="#64748B"/>
+  <!-- Notebook -->
+  <rect x="510" y="204" width="86" height="96" rx="6" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="2"/>
+  <line x1="524" y1="226" x2="582" y2="226" stroke="#CBD5E1" stroke-width="3"/>
+  <line x1="524" y1="244" x2="574" y2="244" stroke="#CBD5E1" stroke-width="3"/>
+</svg>
