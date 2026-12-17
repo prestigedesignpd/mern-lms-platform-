@@ -39,6 +39,14 @@ export function createApp() {
   app.use(express.urlencoded({ extended: true, limit: "1mb" }));
   app.use(cookieParser());
 
+  app.get("/", (_req, res) => {
+    res.status(200).json({
+      success: true,
+      message: "LMS API is running",
+      health: "/api/v1/health",
+    });
+  });
+
   app.use("/api/v1", apiRateLimiter, apiRouter);
 
   app.use(notFoundMiddleware);
