@@ -4,6 +4,7 @@ import { env } from "./env";
 import { logger } from "../utils/logger";
 
 let listenersRegistered = false;
+let connectionPromise: Promise<void> | null = null;
 
 function registerConnectionListeners(): void {
   if (listenersRegistered) return;
@@ -23,29 +24,43 @@ function registerConnectionListeners(): void {
 }
 
 export async function connectDatabase(): Promise<void> {
+  if (mongoose.connection.readyState === 1) {
+    return;
+  }
+
+  if (connectionPromise) {
+    return connectionPromise;
+  }
+
   mongoose.set("strictQuery", true);
 
-  try {
-    await mongoose.connect(env.MONGODB_URI, {
-      serverSelectionTimeoutMS: 8000,
-    });
-    registerConnectionListeners();
-    logger.info("[DB] Connected to MongoDB (primary SRV URI)");
-  } catch (primaryError) {
-    if (!env.MONGODB_LEGACY_URI) {
-      throw primaryError;
+  connectionPromise = (async () => {
+    try {
+      await mongoose.connect(env.MONGODB_URI, {
+        serverSelectionTimeoutMS: 8000,
+      });
+      registerConnectionListeners();
+      logger.info("[DB] Connected to MongoDB (primary SRV URI)");
+    } catch (primaryError) {
+      if (!env.MONGODB_LEGACY_URI) {
+        throw primaryError;
+      }
+
+      logger.info(
+        "[DB] Primary SRV DNS unavailable on this network; connecting via legacy MongoDB URI..."
+      );
+
+      await mongoose.connect(env.MONGODB_LEGACY_URI, {
+        serverSelectionTimeoutMS: 10000,
+      });
+      registerConnectionListeners();
+      logger.info("[DB] Connected to MongoDB (legacy URI)");
+    } finally {
+      connectionPromise = null;
     }
+  })();
 
-    logger.info(
-      "[DB] Primary SRV DNS unavailable on this network; connecting via legacy MongoDB URI..."
-    );
-
-    await mongoose.connect(env.MONGODB_LEGACY_URI, {
-      serverSelectionTimeoutMS: 10000,
-    });
-    registerConnectionListeners();
-    logger.info("[DB] Connected to MongoDB (legacy URI)");
-  }
+  return connectionPromise;
 }
 
 export async function disconnectDatabase(): Promise<void> {
